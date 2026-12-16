@@ -25,8 +25,9 @@ English | [简体中文](README.zh-CN.md)
 ## 🌐 My Sites & Projects
 
 * **[Personal Homepage](https://afterglow-dot.github.io/)** — my academic homepage / blog ([source](https://github.com/Afterglow-Dot/Afterglow-Dot.github.io)).
-* **[3D Lab](https://afterglow-dot.github.io/3D/)** — 3D visualization practice and experiments ([source](https://github.com/Afterglow-Dot/3D)).
-* **[Hydejack](https://afterglow-dot.github.io/Hydejack/)** — theme practice built on Hydejack ([source](https://github.com/Afterglow-Dot/Hydejack)).
+* **[Afterglow Journal](https://afterglow-dot.github.io/afterglow-journal/)** — a VitePress-based personal blog covering study, research, and life ([source](https://github.com/Afterglow-Dot/afterglow-journal)).
+* ~~**[3D Lab](https://afterglow-dot.github.io/3D/)**~~ — 3D visualization practice and experiments ([source](https://github.com/Afterglow-Dot/3D)) — **no longer maintained since 2026-12-16**.
+* ~~**[Hydejack](https://afterglow-dot.github.io/Hydejack/)**~~ — theme practice built on Hydejack ([source](https://github.com/Afterglow-Dot/Hydejack)) — **no longer maintained since 2026-12-16**.
 
 ## 📊 GitHub Footprint
 

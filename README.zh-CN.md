@@ -25,8 +25,9 @@
 ## 🌐 我的小站与项目
 
 * **[个人主页](https://afterglow-dot.github.io/)**：我的学术主页 / 博客小站（[源码仓库](https://github.com/Afterglow-Dot/Afterglow-Dot.github.io)）。
-* **[3D 实验室](https://afterglow-dot.github.io/3D/)**：3D 可视化练习和探索（[源码仓库](https://github.com/Afterglow-Dot/3D)）。
-* **[Hydejack](https://afterglow-dot.github.io/Hydejack/)**：基于 Hydejack 的主题实践（[源码仓库](https://github.com/Afterglow-Dot/Hydejack)）。
+* **[afterglow-journal](https://afterglow-dot.github.io/afterglow-journal/)**：基于 VitePress 的个人博客，记录学习、科研和生活（[源码仓库](https://github.com/Afterglow-Dot/afterglow-journal)）。
+* ~~**[3D 实验室](https://afterglow-dot.github.io/3D/)**~~：3D 可视化练习和探索（[源码仓库](https://github.com/Afterglow-Dot/3D)）—— **已于 2026-12-16 停止维护**。
+* ~~**[Hydejack](https://afterglow-dot.github.io/Hydejack/)**~~：基于 Hydejack 的主题实践（[源码仓库](https://github.com/Afterglow-Dot/Hydejack)）—— **已于 2026-12-16 停止维护**。
 
 ## 📊 我的 GitHub 足迹
 
